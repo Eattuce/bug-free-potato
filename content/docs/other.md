@@ -1,0 +1,4 @@
+---
+title: other
+type: docs
+---

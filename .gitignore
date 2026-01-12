@@ -1,0 +1,10 @@
+# Hugo build output
+/public/
+
+# Hugo cache
+/resources/_gen/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
